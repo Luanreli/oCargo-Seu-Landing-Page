@@ -56,9 +56,10 @@ for (const [, u] of css.matchAll(/url\("?((?!data:)[^")]+)"?\)/g)) ok(existsSync
 // âncoras internas
 for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) ok(html.includes(`id="${id}"`), `âncora sem destino: #${id}`);
 
-// links externos: só para o sistema oficial
+// links externos: só para o sistema oficial e os perfis do criador
+const CREATOR = ['https://www.linkedin.com/in/luan-machado-0329b7302/', 'https://github.com/Luanreli'];
 const external = [...new Set([...html.matchAll(/<a [^>]*href="(https?:[^"]+)"/g)].map((m) => m[1]))];
-for (const u of external) ok(u.startsWith(APP), `link externo fora do sistema oficial: ${u}`);
+for (const u of external) ok(u.startsWith(APP) || CREATOR.includes(u), `link externo fora do sistema oficial: ${u}`);
 ok(external.some((u) => u.endsWith('/cadastro')), 'nenhum botão para /cadastro');
 ok(external.some((u) => u.endsWith('/entrar')), 'nenhum botão para /entrar');
 
