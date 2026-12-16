@@ -1,0 +1,13 @@
+{
+  "name": "ocargoeseu-landing",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Landing page do oCargoéSeu (site estático no Cloudflare Pages).",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/check.mjs",
+    "test": "node scripts/check.mjs",
+    "test:online": "node scripts/check.mjs --online"
+  },
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,18 @@
+# oCargoéSeu
+
+> Plataforma gratuita, em português, para criar currículos adaptados a cada vaga com inteligência artificial, usando só as informações do perfil da pessoa.
+
+O oCargoéSeu ajuda quem busca emprego, estágio ou o primeiro emprego a:
+
+- cadastrar o perfil profissional uma vez (ou importar um currículo em PDF ou Word);
+- analisar uma vaga e ver a compatibilidade estimada com o perfil;
+- receber recomendações do que estudar para os requisitos que ainda faltam;
+- gerar um currículo adaptado à vaga, sem inventar experiências, e baixar em PDF ou Word;
+- preencher candidaturas com a extensão do navegador e acompanhar o histórico de candidaturas.
+
+## Links
+
+- [Criar conta](https://ocargoeseu.4clover.workers.dev/cadastro)
+- [Entrar](https://ocargoeseu.4clover.workers.dev/entrar)
+- [Termos de uso](https://ocargoeseu.4clover.workers.dev/termos)
+- [Política de privacidade](https://ocargoeseu.4clover.workers.dev/privacidade)

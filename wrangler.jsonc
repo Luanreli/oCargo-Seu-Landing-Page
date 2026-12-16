@@ -1,0 +1,8 @@
+// Landing page do oCargoéSeu no Cloudflare Pages: só arquivos estáticos (pasta public/).
+// Publicar: npx wrangler pages deploy (na pasta da landing).
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "ocargoeseu",
+  "pages_build_output_dir": "./public",
+  "compatibility_date": "2026-12-08"
+}
